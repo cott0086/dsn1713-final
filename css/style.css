@@ -9,6 +9,8 @@
   --radius: 8px;
   --heading: "Kumbh Sans", "Segoe UI", Arial, sans-serif;
   --body: "Ubuntu", "Segoe UI", Arial, sans-serif;
+
+
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -219,6 +221,8 @@ h1, h2, h3, h4 { font-family: var(--heading); line-height: 1.1; margin: 0; }
 .footer-col a { text-decoration: none; }
 .footer-col a:hover { text-decoration: underline; }
 .social { display: flex; gap: 0.75rem; align-items: center; }
+
+
 
 /* ---------- Tablet ---------- */
 @media (max-width: 900px) {
