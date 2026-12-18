@@ -16,45 +16,39 @@
 
     <!-- NAV -->
 
-  <header class="sticky-top" id="nav">
-    <div class="container">
-      <a class="navbar-logo" href="donate.html" aria-label="HEFC home" width="40" height="40">
-        <img src="images/hefc-logo.svg" alt="Heron Emergency Food Centre logo" class="img-fluid" data-bs-theme="dark" width="40" height="40">
+     <header class="sticky-top" id="nav" shadow-sm data-bs-theme="dark" style="background-color:#002A38;">
+  <nav class="navbar navbar-expand-lg bg-body-tertiary px-5 px-lg-5 py-3">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="index.html" aria-label="HEFC home">
+        <img src="images/hefc-logo.svg" alt="Heron Emergency Food Centre logo"
+             class="img-fluid" width="40" height="40">
       </a>
-      <span><label for="nav-toggle" class="nav-burger" aria-label="Toggle menu"></label></span>
-      <nav class="navbar navbar-expand-lg bg-body-tertiary">
-      <div class="container-fluid">
-
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarTogglerDemo01" aria-controls="navbarTogglerDemo01" aria-expanded="true" aria-label="Toggle navigation">
-      
-    </button>
-    <div class="collapse navbar-collapse" id="main-nav">
-      <ul class="navbar-nav me-auto my-lg-0 navbar-nav-scroll" style="--bs-scroll-height: 100px;">
-          <li><a class="nav-link active" aria-current="page" href="index.html">Home</a></li>
-          <li><a class="nav-link" href="donate.html">Donate</a></li>
-          <li><a class="nav-link" href="request-food.html">Request Food</a></li>
-      </ul>
-            
-        <ul class="dropdown-menu">
-          <li class="nav-item dropdown ms-auto">
-                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="true">
-                    English
-                </a>
-
-               <ul>
-                <li><a class="dropdown-item" href="#">French</a></li>
-                <li><a class="dropdown-item" href="#">Spanish</a></li>
-              </ul>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+              data-bs-target="#mainNav" aria-controls="mainNav"
+              aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="donate.html">Donate</a></li>
+          <li class="nav-item"><a class="nav-link" href="request-food.html">Request Food</a></li>
+        </ul>
+        <ul class="navbar-nav ms-lg-auto me-lg-3 mb-2 mb-lg-0">
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button"
+               data-bs-toggle="dropdown" aria-expanded="false">English</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#" lang="fr" hreflang="fr">Français</a></li>
+              <li><a class="dropdown-item" href="#" lang="es" hreflang="es">Español</a></li>
+            </ul>
           </li>
         </ul>
-        <button class="btn btn-outline-success" type="submit">Make A Donation</button>
-
-      </form>
+        <a id="donation-btn" class="btn btn-outline-success" href="donate.html">Make a Donation</a>
+      </div>
     </div>
-  </div>
-      </nav>
-    </div>
-  </header>
+  </nav>
+</header>
 
 
   <main>
@@ -98,7 +92,7 @@
 
 
 
-   <footer class="container" id="footer">
+   <footer class="container" id="footer" data-bs-theme="dark" style="background-color:#002A38;">
     <div class="footer-inner py-4">
         <div class="row g-4 align-items-start">
 
